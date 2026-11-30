@@ -1,0 +1,4 @@
+Medicine Name: Paracetamol
+Medicine ID: M101
+Manufacturing Date: 2025-01-15
+Price: 50
